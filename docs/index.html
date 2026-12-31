@@ -5,7 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="format-detection" content="telephone=no">
-<title>World Fair V2 · San Francisco 1915 · At the Panama-Pacific International Exposition</title>
+<title>World Fair V2 · San Francisco 1915 · A Magic Carpet Ride</title>
+<meta name="description" content="Travel through the Panama-Pacific International Exposition in an 83-second digital reconstruction of San Francisco’s 1915 world’s fair.">
+<meta property="og:title" content="World Fair V2 · San Francisco, 1915">
+<meta property="og:image" content="https://dreafunnn.github.io/World-Fair-V2/promenade.jpg">
+<meta property="og:description" content="A Magic Carpet Ride · A digital reconstruction of the 1915 world’s fair.">
 <style>
 :root{
   --paper:#f6f2e9; --ink:#252923; --muted:#625f54; --rule:#cfc5b2; --copper:#92421f; --accent:#c88b56;
@@ -36,7 +40,7 @@ h1 em{color:var(--copper);font-weight:400}
 .length{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted)}
 .screen{display:grid;grid-template-columns:minmax(0,1.73fr) minmax(344px,1fr);align-items:stretch;border-block:1px solid var(--rule)}
 figure{display:grid;align-items:center;background:#151614}
-video{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#151614}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#151614}
 aside{display:flex;flex-direction:column;min-width:0;padding:clamp(18px,2.25vw,34px) 0 0 clamp(22px,3vw,42px)}
 .folio,.controls,.navhead,.refhead{display:flex;align-items:center;justify-content:space-between;gap:1rem}
 .folio{color:var(--copper);margin-bottom:clamp(12px,1.9vh,25px)}
@@ -140,6 +144,15 @@ summary::marker{color:var(--copper);font-size:.72em}
  .links a{font-size:9pt}
  details{border:0}
 }
+.editions{display:flex;gap:.75em 1.6em;align-items:center;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--rule)}
+.editions .version{margin-right:auto;color:var(--copper)}
+.editions a{display:inline-flex;gap:7px;align-items:center}
+.editions a:first-of-type{font-weight:600}
+aside h2{font-size:clamp(29px,2.75vw,39px)}
+.panel p{font-size:clamp(16px,1.37vw,19px);line-height:1.38}
+.credit{margin:1.1em 0}
+@media(max-width:860px){.editions{gap:12px 18px}.editions .version{width:100%}.credit{margin:.9em 0}}
+@media print{.editions{display:none}}
 </style>
 </head>
 <body>
@@ -149,17 +162,17 @@ summary::marker{color:var(--copper);font-size:.72em}
   <div class="ornament" aria-hidden="true">
     <svg viewBox="0 0 36 24" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M1 21h34M9 21a9 9 0 0 1 18 0M18 2v7m-6.5-5.8 2.4 6.6M5.8 7l4.7 5m-8.2.3 6.1 3.3M24.5 3.2l-2.4 6.6M30.2 7l-4.7 5m8.2.3-6.1 3.3"/></svg>
   </div>
-  <p class="subtitle">At the Panama-Pacific International Exposition</p>
-  <span class="length fine">World Fair V2 · 2 min 10 sec</span>
+  <p class="subtitle">A Magic Carpet Ride</p>
+  <span class="length fine">World Fair V2 · 1 min 23 sec</span>
 </header>
 <main>
 <section class="screen" id="screen" aria-label="Film and synchronized viewing notes">
  <figure>
-   <video id="film" preload="metadata" poster="cover.jpg" playsinline controls width="1440" height="1080" aria-label="San Francisco 1915, archival film" src="World-Fair-V2.mp4">
-      <track kind="captions" src="captions.vtt" srclang="en" label="English">
-      <a href="https://github.com/dreafunnn/World-Fair-V2/releases/download/v1.0/World-Fair-V2.mp4">Open the film</a>
+   <video id="film" preload="metadata" poster="promenade.jpg" playsinline controls width="1920" height="1080" aria-label="San Francisco 1915, digital reconstruction" src="promenade.mp4">
+      <track kind="captions" src="promenade.vtt" srclang="en" label="English">
+      <a href="promenade.mp4" download>Open the film</a>
    </video>
-   <p id="error" class="notice" hidden>If streaming is unavailable, download the film. <a href="https://github.com/dreafunnn/World-Fair-V2/releases/download/v1.0/World-Fair-V2.mp4">Open the MP4 directly</a></p>
+   <p id="error" class="notice" hidden>If streaming is unavailable, download the film. <a href="promenade.mp4" download>Open the MP4 directly</a></p>
  </figure>
  <aside aria-label="Viewing notes">
     <div class="folio">
@@ -173,6 +186,12 @@ summary::marker{color:var(--copper);font-size:.72em}
     </div>
  </aside>
 </section>
+<div class="editions small">
+  <span class="version fine">Digital reconstruction</span>
+  <a href="promenade.mp4" download>Download promenade.mp4 ↓</a>
+  <a href="guide.html">Illustrated guide</a>
+  <a href="archive.html">Archival film</a>
+</div>
 <nav aria-labelledby="chapters">
  <div class="navhead"><h2 id="chapters">Scenes</h2><span class="small">Choose a scene to play</span></div>
  <ol id="list"></ol>
@@ -182,48 +201,178 @@ summary::marker{color:var(--copper);font-size:.72em}
 <div class="edition">
   <section>
     <h3 class="fine">About the pictures</h3>
-    <p>This edition brings together motion pictures and photographs of the 1915 fair. The child at the Fountain of the Earth and the Palace of Horticulture appears in scenes staged for the 1915 film <i>The Story of Jewel City</i>. The editor selected, stabilized, reframed and retimed the footage for this screening.</p>
+    <p>This ride through the 1915 Panama-Pacific International Exposition combines computer animation and AI-generated footage. Its crowds, colors and flight path are imagined. The <a href="guide.html">illustrated guide</a> pairs eleven scenes with period views of the fair.</p>
   </section>
   <section>
     <h3 class="fine">About the sound</h3>
-    <p>The ambient sound is a modern reconstruction. The voice heard at the Panama Canal exhibit comes from a period Edison cylinder. In the downloadable master, the alternate audio track plays just that excerpt, with silence elsewhere.</p>
+    <p>The footsteps, voices and fountain sounds recreate the atmosphere of the fair. At the canal exhibit you hear Harry Humphrey describe the Miraflores locks on an <a href="https://phonographia.com/Fairs/1915%20PPIE.htm">Edison cylinder</a>, courtesy of Rod Pickett.</p>
   </section>
 </div>
 <details id="notes"><summary>All viewing notes and sources</summary><div id="references"></div></details>
-<div class="tail small"><a href="https://github.com/dreafunnn/World-Fair-V2/releases/download/v1.0/World-Fair-V2.mp4">Open the full film</a><span><a href="https://github.com/dreafunnn/World-Fair-V2">World Fair V2 on GitHub</a> · <a href="https://github.com/dreafunnn/World-Fair-V2/releases/tag/v1.0">Download the project</a></span></div>
+<div class="tail small"><a href="promenade.mp4" download>Download the web video</a><span><a href="https://github.com/dreafunnn/World-Fair-V2">World Fair V2 on GitHub</a> · <a href="https://github.com/dreafunnn/World-Fair-V2/releases/tag/v1.0">Download the project</a></span></div>
 </footer>
 </div>
 <noscript><p>Enable JavaScript for synchronized notes and scene selection. The film plays with the controls above.</p></noscript>
 <script>
 const sources = {
-  bancroft: ["The Bancroft Library · 1915 film", "https://archive.org/details/cubanc_00001"],
-  gould: ["Prelinger Archives · Gould reel", "https://archive.org/details/0633_Gould_can_5390_1_Panama-Pacific_International_Exposition_11_51_28_00"],
-  universe: ["Library of Congress · 1915 photograph", "https://www.loc.gov/pictures/item/2002706352/"],
-  ages: ["Cardinell-Vincent Co. · Court of Abundance", "https://archive.org/details/storyofexpositio02todd/page/n452/mode/1up"],
-  macomber: ["Ben Macomber · The Jewel City", "https://www.gutenberg.org/cache/epub/7348/pg7348-images.html#id00203"],
-  zone: ["Exposition Blue Book · p. 308", "https://archive.org/download/bluebookcomprehe00pana/page/n311.jpg"],
-  phantom: ["Prelinger Archives · The Phantom City, 1932", "https://archive.org/details/0719_Phantom_City_A_Retrospect_of_the_Panama-Pacific_International_E_06_31_45_00"],
-  cylinder: ["Phonographia · Edison cylinder and receivers", "https://phonographia.com/Fairs/1915%20PPIE.htm"],
-  transit: ["Frank Morton Todd · Canal exhibit", "https://archive.org/details/storyofexpositio02todd/page/150/mode/2up"],
-  canyon: ["Exposition Blue Book · p. 312", "https://archive.org/download/bluebookcomprehe00pana/page/n315.jpg"],
-  sets: ["Interior photographs · Wendy Waszut-Barrett", "https://drypigment.net/2019/12/15/tales-from-a-scenic-artist-and-scholar-part-874-the-grand-canyon-exhibit-for-the-panama-pacific-international-exposition-and-walter-w-burridge/"],
-  prints: ["University of Arizona · Fred Harvey Collection", "https://lib.arizona.edu/special-collections/collections/fred-harvey-hotels-collection"],
-  brochure: ["Santa Fe Railway · Visitor brochure", "https://npshistory.com/publications/grca/brochures/ppie.pdf#page=4"],
-  garden: ["Under the dome · Palace of Horticulture", "https://archive.org/details/storyofexpositio04todd/page/n486/mode/1up"]
+  "gardens": [
+    "The palm-lined approach",
+    "guide.html#gardens"
+  ],
+  "energy": [
+    "Fountain of Energy in 1915",
+    "guide.html#energy"
+  ],
+  "universe": [
+    "The court in a 1915 photograph",
+    "https://www.loc.gov/pictures/item/2002706352/"
+  ],
+  "court": [
+    "The Court of the Ages",
+    "guide.html#court"
+  ],
+  "canal": [
+    "The exhibition entrance",
+    "guide.html#canal"
+  ],
+  "locks": [
+    "The original model",
+    "guide.html#locks"
+  ],
+  "canyon": [
+    "Santa Fe Railway entrance",
+    "guide.html#canyon"
+  ],
+  "ride": [
+    "Photographs of the scenery",
+    "guide.html#ride"
+  ],
+  "palace": [
+    "The palace and its garden",
+    "guide.html#palace"
+  ],
+  "finearts": [
+    "The 1915 view from the east",
+    "https://www.loc.gov/pictures/item/ca0686.photos.016990p/"
+  ],
+  "bay": [
+    "A bird’s-eye view of the fair",
+    "https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Panama-Pacific_International_Exposition,_San_Francisco,_aeroplane_view,_1915.jpg"
+  ],
+  "night": [
+    "A period illustration",
+    "guide.html#night"
+  ]
 };
 const scenes = [
- [0,"Among the fairgoers","A few visitors look straight at the lens. As the view shifts to the garden, watch the hats bob past the stone balustrade.","Motion picture",["bancroft"]],
- [10.5,"The Tower of Jewels","Look beyond the spray of the Fountain of Energy. The camera tilts up the Tower of Jewels, then a wider view places it among the surrounding exhibition buildings.","Motion picture",["gould"]],
- [27.5,"Court of the Universe","Two circular fountains flank the central walk. Look between the domed buildings for ships on the bay.","Photograph",["universe"]],
- [31.5,"Court of the Ages","Fair officials called this the Court of Abundance. Look for the globe of Robert Aitken’s Fountain of the Earth, then the child beside it in a staged scene.","Photograph and staged scene",["ages","bancroft","macomber"]],
- [40.5,"The Panama Canal exhibit","The crowd outside gives a sense of the scale of this attraction on the Zone, the fair’s amusement street. Inside, visitors took seats overlooking a working model of the canal.","Photograph and motion picture",["zone","phantom"]],
- [47,"Listening to the locks","Visitors held receivers to their ears. Listen for Harry Humphrey introducing the Miraflores locks. This 1915 footage survives in a 1932 retrospective.","Film and cylinder recording",["phantom","cylinder"]],
- [55,"A miniature waterway","The camera follows the miniature shoreline. The ships and terrain match the canal model in the retrospective.","Motion picture",["bancroft","transit"]],
- [61.5,"The Grand Canyon ride","Santa Fe Railway visitors rode electric cars past seven panoramas. The worker by the bare tree gives a sense of the painted canyon’s scale.","Photographs",["canyon","sets","prints","brochure"]],
- [73.5,"Palace of Horticulture","The child performer returns beside a fountain. In the photograph of Cuba’s garden under the glass dome, look for the flags between the palms.","Staged scene and photograph",["gould","bancroft","garden"]],
- [87.5,"Palace of Fine Arts","Watch the reflection of the rotunda ripple across the lagoon. A closer view takes us along the colonnade before the camera tilts down from the dome.","Motion picture",["bancroft"]],
- [105.5,"Above the fairgrounds","From high above the exhibition grounds, the camera pans past the rooftops and arcades. The water of San Francisco Bay appears just beyond the buildings.","Motion picture",["bancroft"]],
- [114.5,"The fair after dark","Electric lights outline the buildings on the Zone. In the final view, searchlights fan out behind the Tower of Jewels. Compare its silhouette with the daylight view near the start of the film.","Motion picture",["gould"]]
+  [
+    0,
+    "South Gardens",
+    "Follow two women in straw hats through the gardens. The Tower of Jewels rises above the palms in the distance.",
+    "Compare with the historical record",
+    [
+      "gardens"
+    ]
+  ],
+  [
+    4.5,
+    "Fountain of Energy",
+    "The camera passes close to the water. Look through the spray for the arch at the base of the tower.",
+    "Compare with the historical record",
+    [
+      "energy"
+    ]
+  ],
+  [
+    8.5,
+    "Court of the Universe",
+    "Pass under the Tower of Jewels. The ride imagines one long pool here. A photograph from 1915 shows two circular basins flanking a walkway.",
+    "Compare with the historical record",
+    [
+      "universe"
+    ]
+  ],
+  [
+    16,
+    "Court of the Ages",
+    "The globe beside the water belongs to the Fountain of the Earth. This courtyard also appeared in fair publications as the Court of Abundance.",
+    "Compare with the historical record",
+    [
+      "court"
+    ]
+  ],
+  [
+    21,
+    "The Panama Canal",
+    "Inside the exhibition, rows of moving seats took visitors past a working model. They could hear a recorded guide through receivers.",
+    "Compare with the historical record",
+    [
+      "canal"
+    ]
+  ],
+  [
+    26,
+    "Miraflores Locks",
+    "Listen for the crackle of a cylinder recording as the camera moves down to the level of a miniature steamship.",
+    "Compare with the historical record",
+    [
+      "locks"
+    ]
+  ],
+  [
+    36,
+    "Grand Canyon of Arizona",
+    "The Santa Fe Railway brought the canyon to the fair. Two large arches mark the entrance to its attraction on the Zone.",
+    "Compare with the historical record",
+    [
+      "canyon"
+    ]
+  ],
+  [
+    40,
+    "The observation car",
+    "The railway took visitors past painted scenery and three-dimensional sets. Watch the branches slip past the distant canyon walls.",
+    "Compare with the historical record",
+    [
+      "ride"
+    ]
+  ],
+  [
+    52,
+    "Palace of Horticulture",
+    "From the reflecting pool, rise through Cuba’s tropical garden and look up at the steel ribs of the glass dome.",
+    "Compare with the historical record",
+    [
+      "palace"
+    ]
+  ],
+  [
+    62,
+    "Palace of Fine Arts",
+    "Cross the lagoon and pass between the columns of the palace. Watch the reflections shift as the camera turns toward the rotunda.",
+    "Compare with the historical record",
+    [
+      "finearts"
+    ]
+  ],
+  [
+    70.5,
+    "Above the fairgrounds",
+    "The ride lifts above the rotunda for an imagined view along the bay. Beyond the palace, the fairgrounds stretch down the shoreline.",
+    "Compare with the historical record",
+    [
+      "bay"
+    ]
+  ],
+  [
+    74,
+    "After dark",
+    "Return to the Court of the Ages by firelight, then look up at the searchlights behind the Tower of Jewels.",
+    "Compare with the historical record",
+    [
+      "night"
+    ]
+  ]
 ];
 const el=id=>document.getElementById(id);
 const film=el("film"), list=el("list"), notes=el("notes");
@@ -247,7 +396,7 @@ let current=-1;
 function show(i){
   if(i===current)return;
   const [time,title,copy,kind,ids]=scenes[i];
-  const end=scenes[i+1]?.[0]??130;
+  const end=scenes[i+1]?.[0]??83;
   tags[current]?.removeAttribute("aria-current");
   el("panels").children[current]?.classList.remove("chosen");
   current=i;

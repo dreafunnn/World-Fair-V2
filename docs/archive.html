@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<title>World Fair V2 · San Francisco 1915 · At the Panama-Pacific International Exposition</title>
+<style>
+:root{
+  --paper:#f6f2e9; --ink:#252923; --muted:#625f54; --rule:#cfc5b2; --copper:#92421f; --accent:#c88b56;
+  --serif:"Iowan Old Style",Baskerville,"Palatino Linotype","Book Antiqua",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:normal 17px/1.47 var(--serif)}
+body::before{content:"";height:5px;display:block;background:var(--ink);border-bottom:1px solid var(--accent)}
+.shell{width:min(1160px,94%,max(940px,136vh));margin:auto}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
+h1,h2,h3{font-weight:400;line-height:1.06;letter-spacing:-.025em;text-wrap:balance}
+a,button,summary{color:inherit;-webkit-tap-highlight-color:transparent}
+button,summary{cursor:pointer}
+a{text-decoration-color:#b29e84;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{color:var(--copper);text-decoration-color:currentColor}
+a:focus-visible,video:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+button{font:inherit;background:none;border:0;padding:0}
+.fine{font:600 11px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.15em}
+.small{font:500 13px/1.45 var(--sans)}
+header{display:flex;align-items:center;gap:clamp(12px,2vw,28px);padding:clamp(18px,3vh,38px) 0}
+h1{font-size:clamp(42px,4.4vw,62px);white-space:nowrap;line-height:.99}
+h1 em{color:var(--copper);font-weight:400}
+.subtitle{font-size:clamp(17px,1.58vw,22px);line-height:1.18;font-style:italic;color:var(--muted);max-width:17em}
+.ornament{display:flex;align-items:center;gap:8px;color:var(--copper);flex:1}
+.ornament::before,.ornament::after{content:"";height:1px;background:var(--rule);flex:1}
+.ornament svg{width:31px;height:22px}
+.length{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted)}
+.screen{display:grid;grid-template-columns:minmax(0,1.73fr) minmax(344px,1fr);align-items:stretch;border-block:1px solid var(--rule)}
+figure{display:grid;align-items:center;background:#151614}
+video{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#151614}
+aside{display:flex;flex-direction:column;min-width:0;padding:clamp(18px,2.25vw,34px) 0 0 clamp(22px,3vw,42px)}
+.folio,.controls,.navhead,.refhead{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.folio{color:var(--copper);margin-bottom:clamp(12px,1.9vh,25px)}
+.folio .clock{color:var(--muted);font-variant-numeric:tabular-nums}
+aside h2{font-size:clamp(31px,3.1vw,43px);max-width:15em}
+.panels{display:grid}
+.panel{grid-area:1/1;visibility:hidden}
+.panel.chosen{visibility:visible}
+.panel p{margin-top:.8em;font-size:clamp(17px,1.43vw,20px);line-height:1.43;text-wrap:pretty}
+.credit{margin:1.25em 0 1.3em}
+.credit-label{color:var(--muted);font-size:10px;margin-bottom:.38rem}
+.links{display:grid;gap:7px}
+.links a{font:500 13px/1.42 var(--sans);width:fit-content}
+.links a::after{display:inline-block;content:"↗";margin-left:.35em;color:var(--copper);font:14px/1 var(--sans)}
+.controls{border-top:1px solid var(--rule);margin-top:auto;padding:.9em 0;gap:6px}
+.controls button{display:flex;gap:8px;align-items:center;min-height:32px}
+.controls button:disabled{opacity:.38;cursor:default}
+.controls button:not(:disabled):hover{color:var(--copper)}
+.arrow{font:21px/1 var(--serif);color:var(--copper)}
+.navhead{margin:1.35em 0 .67em}
+.navhead h2,.refhead h2{font-size:27px}
+.navhead .small{color:var(--muted)}
+nav ol{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:column;grid-template-rows:repeat(4,auto);column-gap:clamp(18px,3vw,40px)}
+nav li{border-top:1px solid var(--rule);display:grid}
+nav button{text-align:left;width:100%;display:grid;grid-template-columns:12px 1fr auto;align-items:center;gap:9px;line-height:1.18;padding:11px 9px 11px 6px;min-height:45px;transition:background-color .15s}
+nav button::before{content:"";width:6px;height:6px;justify-self:center;border:1px solid #ad987f;transform:rotate(45deg)}
+nav button:hover{background:#efe8db}
+nav button[aria-current]{color:#fffaf0;background:var(--ink)}
+nav button[aria-current]::before{transform:none;border:5px solid transparent;border-left:8px solid #efb87b;border-right:0;width:0;height:0}
+nav time{color:var(--muted);font:500 12px/1.2 var(--sans);font-variant-numeric:tabular-nums}
+nav button[aria-current] time{color:#edc59f}
+footer{border-top:1px solid var(--rule);margin:1.8em 0 3em;padding-top:1.25em}
+.edition{display:grid;grid-template-columns:1fr 1fr;gap:1rem 5%}
+.edition h3{margin-bottom:.55em;color:var(--copper);letter-spacing:.13em}
+.edition p,.entry p{font-size:16px;color:var(--muted)}
+details{margin-top:1.3em;border-block:1px solid var(--rule)}
+summary{padding:.75em 0;font-size:20px}
+summary::marker{color:var(--copper);font-size:.72em}
+#references{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25em 4%;margin:.85em 0 1.6em}
+.entry{border-top:1px solid var(--rule);padding-top:1em;break-inside:avoid}
+.entry h3{font-size:21px}
+.entry time{color:var(--copper);font-variant-numeric:tabular-nums}
+.entry p{margin:.62em 0}
+.tail{margin-top:1.4em;display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap;color:var(--muted)}
+.notice{color:var(--paper);padding:18px;text-align:center;font-family:var(--sans);font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:980px){
+ .screen{grid-template-columns:minmax(0,1.54fr) minmax(306px,1fr)}
+ aside{padding-top:16px;padding-left:20px}
+ aside h2{font-size:30px}
+ .panel p{font-size:16px}
+ .controls{padding:.55em 0}
+ .links{gap:5px}
+ .credit{margin:.85em 0}
+ nav button{font-size:16px;grid-template-columns:10px 1fr auto;gap:7px}
+ .length{display:none}
+}
+@media(max-width:860px){
+ .shell{width:min(94%,640px)}
+ header{display:block}
+ h1{font-size:clamp(36px,8.8vw,51px)}
+ .subtitle{margin-top:.48em;max-width:100%;font-size:17px}
+ .ornament{display:none}
+ .screen{display:block}
+ aside{position:relative;padding:18px 0 0}
+ .folio{margin-bottom:9px}
+ .panels{display:grid}
+.panel{grid-area:1/1;visibility:hidden}
+.panel.chosen{visibility:visible}
+.panel p{margin-top:.55em;font-size:17px}
+ .credit{margin:1em 0}
+ .navhead{margin-top:1em}
+ .navhead .small{font-size:12px}
+ nav ol{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(6,auto);column-gap:15px}
+ #references,.edition{grid-template-columns:1fr}
+ .tail{font-size:12px}
+}
+@media(max-width:535px){
+ .shell{width:92%}
+ .subtitle{max-width:20em}
+ nav ol{display:block}
+ nav button{font-size:17px}
+ .navhead{align-items:baseline}
+ .navhead h2{font-size:24px}
+ .navhead .small{font-size:11px}
+ .links{gap:8px}
+ .controls{padding:.32em 0}
+ .controls button{min-height:42px}
+}
+@media print{
+ @page{margin:16mm}
+ .shell{width:100%;max-width:none}
+ body{background:white;font-size:11pt}
+ body::before,.screen,nav,.tail,summary,.ornament{display:none}
+ header{display:block;padding:0}
+ h1{font-size:32pt}
+ .subtitle{max-width:none;margin-top:.4rem}
+ footer{margin-top:1rem}
+ .edition p,.entry p{font-size:10.5pt}
+ #references{grid-template-columns:1fr 1fr}
+ .links a{font-size:9pt}
+ details{border:0}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+<header>
+  <h1>San Francisco <em>1915</em></h1>
+  <div class="ornament" aria-hidden="true">
+    <svg viewBox="0 0 36 24" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M1 21h34M9 21a9 9 0 0 1 18 0M18 2v7m-6.5-5.8 2.4 6.6M5.8 7l4.7 5m-8.2.3 6.1 3.3M24.5 3.2l-2.4 6.6M30.2 7l-4.7 5m8.2.3-6.1 3.3"/></svg>
+  </div>
+  <p class="subtitle"><a href="./">← Back to Promenade</a></p>
+  <span class="length fine">Archival film · 2 min 10 sec</span>
+</header>
+<main>
+<section class="screen" id="screen" aria-label="Film and synchronized viewing notes">
+ <figure>
+   <video id="film" preload="metadata" poster="cover.jpg" playsinline controls width="1440" height="1080" aria-label="San Francisco 1915, archival film" src="World-Fair-V2.mp4">
+      <track kind="captions" src="captions.vtt" srclang="en" label="English">
+      <a href="https://github.com/dreafunnn/World-Fair-V2/releases/download/v1.0/World-Fair-V2.mp4">Open the film</a>
+   </video>
+   <p id="error" class="notice" hidden>If streaming is unavailable, download the film. <a href="https://github.com/dreafunnn/World-Fair-V2/releases/download/v1.0/World-Fair-V2.mp4">Open the MP4 directly</a></p>
+ </figure>
+ <aside aria-label="Viewing notes">
+    <div class="folio">
+       <span class="fine" id="folio"></span>
+       <span class="small clock" id="stamp"></span>
+    </div>
+    <div id="panels" class="panels" aria-live="polite"></div>
+    <div class="controls small">
+       <button id="back" type="button"><span class="arrow" aria-hidden="true">←</span> Previous scene</button>
+       <button id="next" type="button">Next scene <span class="arrow" aria-hidden="true">→</span></button>
+    </div>
+ </aside>
+</section>
+<nav aria-labelledby="chapters">
+ <div class="navhead"><h2 id="chapters">Scenes</h2><span class="small">Choose a scene to play</span></div>
+ <ol id="list"></ol>
+</nav>
+</main>
+<footer>
+<div class="edition">
+  <section>
+    <h3 class="fine">About the pictures</h3>
+    <p>This edition brings together motion pictures and photographs of the 1915 fair. The child at the Fountain of the Earth and the Palace of Horticulture appears in scenes staged for the 1915 film <i>The Story of Jewel City</i>. The editor selected, stabilized, reframed and retimed the footage for this screening.</p>
+  </section>
+  <section>
+    <h3 class="fine">About the sound</h3>
+    <p>The ambient sound is a modern reconstruction. The voice heard at the Panama Canal exhibit comes from a period Edison cylinder. In the downloadable master, the alternate audio track plays just that excerpt, with silence elsewhere.</p>
+  </section>
+</div>
+<details id="notes"><summary>All viewing notes and sources</summary><div id="references"></div></details>
+<div class="tail small"><a href="https://github.com/dreafunnn/World-Fair-V2/releases/download/v1.0/World-Fair-V2.mp4">Download the archival film</a><span><a href="./">Watch Promenade</a> · <a href="https://github.com/dreafunnn/World-Fair-V2">World Fair V2 on GitHub</a> · <a href="https://github.com/dreafunnn/World-Fair-V2/releases/tag/v1.0">Download the project</a></span></div>
+</footer>
+</div>
+<noscript><p>Enable JavaScript for synchronized notes and scene selection. The film plays with the controls above.</p></noscript>
+<script>
+const sources = {
+  bancroft: ["The Bancroft Library · 1915 film", "https://archive.org/details/cubanc_00001"],
+  gould: ["Prelinger Archives · Gould reel", "https://archive.org/details/0633_Gould_can_5390_1_Panama-Pacific_International_Exposition_11_51_28_00"],
+  universe: ["Library of Congress · 1915 photograph", "https://www.loc.gov/pictures/item/2002706352/"],
+  ages: ["Cardinell-Vincent Co. · Court of Abundance", "https://archive.org/details/storyofexpositio02todd/page/n452/mode/1up"],
+  macomber: ["Ben Macomber · The Jewel City", "https://www.gutenberg.org/cache/epub/7348/pg7348-images.html#id00203"],
+  zone: ["Exposition Blue Book · p. 308", "https://archive.org/download/bluebookcomprehe00pana/page/n311.jpg"],
+  phantom: ["Prelinger Archives · The Phantom City, 1932", "https://archive.org/details/0719_Phantom_City_A_Retrospect_of_the_Panama-Pacific_International_E_06_31_45_00"],
+  cylinder: ["Phonographia · Edison cylinder and receivers", "https://phonographia.com/Fairs/1915%20PPIE.htm"],
+  transit: ["Frank Morton Todd · Canal exhibit", "https://archive.org/details/storyofexpositio02todd/page/150/mode/2up"],
+  canyon: ["Exposition Blue Book · p. 312", "https://archive.org/download/bluebookcomprehe00pana/page/n315.jpg"],
+  sets: ["Interior photographs · Wendy Waszut-Barrett", "https://drypigment.net/2019/12/15/tales-from-a-scenic-artist-and-scholar-part-874-the-grand-canyon-exhibit-for-the-panama-pacific-international-exposition-and-walter-w-burridge/"],
+  prints: ["University of Arizona · Fred Harvey Collection", "https://lib.arizona.edu/special-collections/collections/fred-harvey-hotels-collection"],
+  brochure: ["Santa Fe Railway · Visitor brochure", "https://npshistory.com/publications/grca/brochures/ppie.pdf#page=4"],
+  garden: ["Under the dome · Palace of Horticulture", "https://archive.org/details/storyofexpositio04todd/page/n486/mode/1up"]
+};
+const scenes = [
+ [0,"Among the fairgoers","A few visitors look straight at the lens. As the view shifts to the garden, watch the hats bob past the stone balustrade.","Motion picture",["bancroft"]],
+ [10.5,"The Tower of Jewels","Look beyond the spray of the Fountain of Energy. The camera tilts up the Tower of Jewels, then a wider view places it among the surrounding exhibition buildings.","Motion picture",["gould"]],
+ [27.5,"Court of the Universe","Two circular fountains flank the central walk. Look between the domed buildings for ships on the bay.","Photograph",["universe"]],
+ [31.5,"Court of the Ages","Fair officials called this the Court of Abundance. Look for the globe of Robert Aitken’s Fountain of the Earth, then the child beside it in a staged scene.","Photograph and staged scene",["ages","bancroft","macomber"]],
+ [40.5,"The Panama Canal exhibit","The crowd outside gives a sense of the scale of this attraction on the Zone, the fair’s amusement street. Inside, visitors took seats overlooking a working model of the canal.","Photograph and motion picture",["zone","phantom"]],
+ [47,"Listening to the locks","Visitors held receivers to their ears. Listen for Harry Humphrey introducing the Miraflores locks. This 1915 footage survives in a 1932 retrospective.","Film and cylinder recording",["phantom","cylinder"]],
+ [55,"A miniature waterway","The camera follows the miniature shoreline. The ships and terrain match the canal model in the retrospective.","Motion picture",["bancroft","transit"]],
+ [61.5,"The Grand Canyon ride","Santa Fe Railway visitors rode electric cars past seven panoramas. The worker by the bare tree gives a sense of the painted canyon’s scale.","Photographs",["canyon","sets","prints","brochure"]],
+ [73.5,"Palace of Horticulture","The child performer returns beside a fountain. In the photograph of Cuba’s garden under the glass dome, look for the flags between the palms.","Staged scene and photograph",["gould","bancroft","garden"]],
+ [87.5,"Palace of Fine Arts","Watch the reflection of the rotunda ripple across the lagoon. A closer view takes us along the colonnade before the camera tilts down from the dome.","Motion picture",["bancroft"]],
+ [105.5,"Above the fairgrounds","From high above the exhibition grounds, the camera pans past the rooftops and arcades. The water of San Francisco Bay appears just beyond the buildings.","Motion picture",["bancroft"]],
+ [114.5,"The fair after dark","Electric lights outline the buildings on the Zone. In the final view, searchlights fan out behind the Tower of Jewels. Compare its silhouette with the daylight view near the start of the film.","Motion picture",["gould"]]
+];
+const el=id=>document.getElementById(id);
+const film=el("film"), list=el("list"), notes=el("notes");
+const tags=[];
+const clock=t=>Math.floor(t/60)+":"+String(Math.floor(t%60)).padStart(2,"0")+(t%1?".5":"");
+function make(tag,parent,text,className){
+  const node=document.createElement(tag);
+  if(text)node.textContent=text;
+  if(className)node.className=className;
+  parent.append(node);
+  return node;
+}
+function linksFor(parent,ids){
+  for(const id of ids){
+    const [label,url]=sources[id];
+    const a=make("a",parent,label);
+    a.href=url;a.target="_blank";a.rel="noopener noreferrer";
+  }
+}
+let current=-1;
+function show(i){
+  if(i===current)return;
+  const [time,title,copy,kind,ids]=scenes[i];
+  const end=scenes[i+1]?.[0]??130;
+  tags[current]?.removeAttribute("aria-current");
+  el("panels").children[current]?.classList.remove("chosen");
+  current=i;
+  el("panels").children[i].classList.add("chosen");
+  tags[i].setAttribute("aria-current","true");
+  el("folio").textContent="Scene "+String(i+1).padStart(2,"0")+" of "+scenes.length;
+  el("stamp").textContent=clock(time)+" – "+clock(end);
+  el("back").disabled=i===0;
+  el("next").disabled=i===scenes.length-1;
+}
+function seek(i,fromList){
+  if(!scenes[i])return;
+  if(fromList){
+    const screen=el("screen");
+    if(screen.getBoundingClientRect().top<0)screen.scrollIntoView({block:"start"});
+  }
+  show(i);
+  film.currentTime=scenes[i][0];
+  film.play().catch(()=>{if(film.error)el("error").hidden=false;});
+}
+scenes.forEach(([start,title,copy,kind,ids],i)=>{
+  const panel=make("div",el("panels"),null,"panel");
+  make("h2",panel,title);
+  make("p",panel,copy);
+  const credit=make("div",panel,null,"credit");
+  make("div",credit,kind,"fine credit-label");
+  linksFor(make("div",credit,null,"links"),ids);
+  const item=make("li",list);
+  const btn=make("button",item);
+  btn.type="button";
+  make("span",btn,title);
+  make("time",btn,clock(start)).dateTime="PT"+start+"S";
+  btn.addEventListener("click",()=>seek(i,true));
+  tags.push(btn);
+  const article=make("article",el("references"),null,"entry");
+  const header=make("div",article,null,"refhead");
+  make("h3",header,title);
+  make("time",header,clock(start),"small").dateTime="PT"+start+"S";
+  make("p",article,copy);
+  linksFor(make("div",article,null,"links"),ids);
+});
+function sync(){
+  let i=0;
+  while(i+1<scenes.length && film.currentTime>=scenes[i+1][0])i++;
+  show(i);
+}
+el("back").onclick=()=>seek(current-1,false);
+el("next").onclick=()=>seek(current+1,false);
+film.addEventListener("timeupdate",sync);
+film.addEventListener("seeked",sync);
+film.addEventListener("error",()=>{el("error").hidden=false});
+if(film.error)el("error").hidden=false;
+let wasOpen=false;
+window.addEventListener("beforeprint",()=>{wasOpen=notes.open;notes.open=true});
+window.addEventListener("afterprint",()=>{notes.open=wasOpen});
+show(0);
+</script>
+</body>
+</html>

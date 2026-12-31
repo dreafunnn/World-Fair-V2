@@ -1,10 +1,10 @@
 # San Francisco 1915 — A Magic Carpet Ride
 
-Play [the fourth edition](out/promenade.mp4) with stereo sound or [watch just the first 25 seconds](assets/generated/promenade/opening.mp4). In 83 seconds, you travel through the 1915 Panama-Pacific International Exposition, from the palm-lined approach to the nighttime illuminations. The English **Landmarks** subtitle track identifies each stop and transcribes the historic speech. Labels are off by default.
+[Watch Promenade](https://dreafunnn.github.io/World-Fair-V2/) with stereo sound and optional English captions. In 83 seconds, you travel through the 1915 Panama-Pacific International Exposition, from the palm-lined approach to the nighttime illuminations.
 
-The [illustrated field guide](src/promenade/field-guide.html) puts scenes from the ride beside eleven archival photographs and illustrations. Open the guide in a browser and select **Play scene** to watch the moving view beside its source. Keep the film and guide in their project folders for offline playback.
+The [illustrated field guide](https://dreafunnn.github.io/World-Fair-V2/guide.html) puts scenes from the ride beside eleven archival photographs and illustrations. Select **Play scene** to compare the moving view with its source.
 
-Earlier versions include the [third edition](out/ride.mp4), the [extended cut](out/extended.mp4) and the [original ride](out/final.mp4).
+The [complete project](https://github.com/dreafunnn/World-Fair-V2/releases/download/v1.0/World-Fair-V2.zip) contains this film in `out/promenade.mp4`, a 25-second preview in `assets/generated/promenade/opening.mp4` and the earlier cuts in `out/ride.mp4`, `out/extended.mp4` and `out/final.mp4`. For offline viewing, open `src/promenade/field-guide.html` after unzipping.
 
 ## The route
 
@@ -27,13 +27,15 @@ Earlier versions include the [third edition](out/ride.mp4), the [extended cut](o
 
 ## Historical evidence
 
+The film shows one broad pool in the Court of the Universe. A [1915 photograph at the Library of Congress](https://www.loc.gov/pictures/item/2002706352/) shows two circular basins separated by a walk.
+
 The camera compresses a day and a journey across the grounds into a short flight. This digital reconstruction combines newly modeled geometry, animated footage and photographic scenery. The visitors in the South Gardens, courts and attractions were animated for the film. The archival photographs record particular views of the buildings. They do not show how each person moved or what a flying visitor would have seen. Some distant crowds and background buildings remain part of the scenery. The aircraft-like route, the view beside the model ship, exact visitor positions, individual costumes, coach fittings, foliage, ornamental details, proportions and colors are artistic interpretations.
 
 - The Palace of Horticulture roof follows [Todd’s description of the steel framework](https://archive.org/details/storyofexpositio02todd/page/23/mode/1up). The camera follows an imagined path up from the Cuban garden.
 - The architect’s Court of the Ages and the official Court of Abundance are [two names for the same court](https://www.gutenberg.org/cache/epub/7348/pg7348-images.html#id00203). Compare [the finished court](https://archive.org/details/storyofexpositio02todd/page/n452/mode/1up), [the nighttime color plate](https://archive.org/details/storyofexpositio02todd/page/n530/mode/1up) and [the account of the gas flames and steam](https://www.gutenberg.org/cache/epub/3151/pg3151-images.html#id00931).
 - The canal set follows [the 1915 entrance photograph](https://archive.org/details/bluebookcomprehe00pana/page/n311), [the working model](https://commons.wikimedia.org/wiki/File:Panama_Canal_hb096nb0z7-FID657.jpg) and [Todd’s account of the electrically propelled seating](https://archive.org/details/storyofexpositio02todd/page/150/mode/2up). Listen for the marker by the right bank. The voices heard through the receivers were synchronized to the passing scenery.
 - The spoken excerpt is Harry Humphrey introducing the Miraflores locks on the Edison Blue Amberol cylinder *The Operation of the Panama Canal*, Zone D. The recording is courtesy of Rod Pickett via [Phonographia, which also reproduces film stills of the receivers](https://phonographia.com/Fairs/1915%20PPIE.htm). The recording retains its surface noise.
-- The [Santa Fe brochure](https://npshistory.com/publications/grca/brochures/ppie.pdf#page=4), [entrance photograph](https://archive.org/details/bluebookcomprehe00pana/page/n316) and [photographs of the artificial canyon collected by Wendy Waszut-Barrett](https://drypigment.net/2019/12/15/tales-from-a-scenic-artist-and-scholar-part-874-the-grand-canyon-exhibit-for-the-panama-pacific-international-exposition-and-walter-w-burridge/) show how the display combined a railway, three-dimensional scenery and painting.
+- The [Santa Fe brochure](https://npshistory.com/publications/grca/brochures/ppie.pdf#page=4), [entrance photograph](https://archive.org/download/bluebookcomprehe00pana/page/n315.jpg) and [photographs of the artificial canyon collected by Wendy Waszut-Barrett](https://drypigment.net/2019/12/15/tales-from-a-scenic-artist-and-scholar-part-874-the-grand-canyon-exhibit-for-the-panama-pacific-international-exposition-and-walter-w-burridge/) show how the display combined a railway, three-dimensional scenery and painting.
 - The [east approach to Horticulture](https://archive.org/details/storyofexpositio02todd/page/n164/mode/1up) and [the Cuban installation below the dome](https://archive.org/details/storyofexpositio04todd/page/n486/mode/1up) supplied the architectural and planting references.
 - Ben Macomber’s [The Jewel City](https://www.gutenberg.org/cache/epub/7348/pg7348-images.html) informed the approach to the gardens and the nighttime searchlights.
 - John D. Barry’s [The City of Domes](https://www.gutenberg.org/cache/epub/3151/pg3151-images.html) describes the colors, the courts and the Fine Arts colonnade.
