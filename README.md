@@ -2,7 +2,7 @@
 
 **San Francisco, 1915 · A Magic Carpet Ride**
 
-[Watch Promenade](https://dreafunnn.github.io/World-Fair-V2/) · [Illustrated guide](https://dreafunnn.github.io/World-Fair-V2/guide.html) · [Complete project](https://github.com/dreafunnn/World-Fair-V2/releases/download/v1.0/World-Fair-V2.zip)
+[Watch Promenade](https://dreafunnn.github.io/World-Fair-V2/) · [Download the original promenade.mp4](https://github.com/dreafunnn/World-Fair-V2/releases/download/v1.0/promenade.mp4) · [Illustrated guide](https://dreafunnn.github.io/World-Fair-V2/guide.html) · [Complete project](https://github.com/dreafunnn/World-Fair-V2/releases/download/v1.0/World-Fair-V2.zip)
 
 [![The Tower of Jewels from the South Gardens in Promenade](docs/promenade.jpg)](https://dreafunnn.github.io/World-Fair-V2/)
 
