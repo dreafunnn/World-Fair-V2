@@ -1,0 +1,87 @@
+{
+  "10": {
+    "frames": 81,
+    "seed": 1915,
+    "prompt": "A continuous photorealistic 1915 movie shot, gliding directly forward at steady walking speed. The camera advances smoothly several meters between strolling visitors toward the entrance of the Panama Canal exhibition, with the lens at eye level and perfectly level horizon. The camera overtakes two visitors near the edges. Men and women in period attire walk naturally ahead of us, their arms swinging, long skirts and jackets moving. At the doors the line inches forward and visitors step inside. Small flags ripple in a steady breeze overhead. Warm sun on the pale stone building. Stable architecture, a stabilized smooth tracking shot.",
+    "model": "dgrauet/ltx-2.3-mlx-q4",
+    "size": [
+      768,
+      448
+    ],
+    "steps": [
+      8,
+      3
+    ],
+    "fps": 24,
+    "source": "assets/generated/views/10.png",
+    "conditioning": 1.0
+  },
+  "11": {
+    "frames": 89,
+    "seed": 1988,
+    "prompt": "A flowing point-of-view ride aboard a slow, smooth moving viewing platform at the 1915 San Francisco world's fair. We are seated beside the man with the black bowler hat. The entire row of seated visitors is carried slowly and steadily past this vast miniature landscape. As the tiny locks pass by, the camera gently arcs left from the man toward the working canal model and tilts down a little. The nearest audience members turn their heads slightly to follow the tiny ship. Their hands steadily hold the historical black listening devices to their ears the entire time. A miniature steamer travels forward in the right hand lock below. Everything moves very smoothly as if on rails. Wide lens, continuous stable documentary cinematography. Period costumes, warm light.",
+    "model": "dgrauet/ltx-2.3-mlx-q4",
+    "size": [
+      704,
+      384
+    ],
+    "steps": [
+      6,
+      1
+    ],
+    "fps": 24,
+    "source": "assets/generated/views/11.png",
+    "conditioning": 1.0
+  },
+  "13": {
+    "frames": 89,
+    "seed": 5836,
+    "prompt": "Travel forward on a smooth dolly past the lamppost into the dark middle arch at the 1915 San Francisco world's fair. The large lamppost quickly passes the left of the lens. The woman in the blue skirt and the man in the brown suit walk directly away from us and into the open entrance in front of us. Across the street, men and women in early twentieth century clothes walk about, the ladies' long skirts sway. The tassels and banners move gently overhead in the ocean breeze. A seamless, steady eye level historical film shot at constant speed, physical camera tracking forward through the street, holding a level horizon throughout. Natural motion, golden sun and deep shadows.",
+    "model": "dgrauet/ltx-2.3-mlx-q4",
+    "size": [
+      704,
+      384
+    ],
+    "steps": [
+      6,
+      1
+    ],
+    "fps": 24,
+    "source": "assets/generated/views/13.png",
+    "conditioning": 1.0
+  },
+  "14": {
+    "frames": 89,
+    "seed": 2281,
+    "prompt": "A gentle cinematic sideways tracking shot aboard a smoothly moving open-sided wooden electric observation coach, at the Grand Canyon exhibit of the 1915 world's fair. Viewed entirely from our seat inside the car. The foreground visitors, wooden seat, roof posts and polished brass rail on the left travel with the camera, remaining beside us. The woman turns her hat slightly as she looks at the scenery. We move forward on a track curving left. Through the opening, the tree trunk slides steadily to the right past us, agaves and rocks sweep past the car with beautiful depth, distant red painted cliffs shift very slowly behind them. The camera looks out over the right side of the coach. Completely smooth continuous movement on rails, steady horizon, magical sunset lighting.",
+    "model": "dgrauet/ltx-2.3-mlx-q4",
+    "size": [
+      704,
+      384
+    ],
+    "steps": [
+      6,
+      2
+    ],
+    "fps": 24,
+    "source": "assets/generated/views/14.png",
+    "conditioning": 1.0
+  },
+  "17": {
+    "frames": 73,
+    "seed": 425,
+    "prompt": "One clean, flowing, stabilized first person camera shot advancing directly forward several metres through the 1915 conservatory between the two Cuban flags toward the tropical plants beyond. Dappled golden sunlight, fine detail. The two figures ahead of us walk slowly away from us. The fronds rustle, flags move gently in still air and the two flag poles move apart as we approach and pass between them. A graceful steady upward drift toward the huge glass dome overhead begins toward the end. Wide lens, elegant smooth motion, continuous realistic cinematography.",
+    "model": "dgrauet/ltx-2.3-mlx-q4",
+    "size": [
+      704,
+      384
+    ],
+    "steps": [
+      6,
+      2
+    ],
+    "fps": 24,
+    "source": "assets/generated/views/17.png",
+    "conditioning": 1.0
+  }
+}

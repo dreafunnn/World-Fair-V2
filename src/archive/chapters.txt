@@ -1,0 +1,61 @@
+;FFMETADATA1
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=10500
+title=Among the fairgoers
+[CHAPTER]
+TIMEBASE=1/1000
+START=10500
+END=27500
+title=The Tower of Jewels
+[CHAPTER]
+TIMEBASE=1/1000
+START=27500
+END=31500
+title=Court of the Universe
+[CHAPTER]
+TIMEBASE=1/1000
+START=31500
+END=40500
+title=Court of the Ages
+[CHAPTER]
+TIMEBASE=1/1000
+START=40500
+END=47000
+title=The Panama Canal exhibit
+[CHAPTER]
+TIMEBASE=1/1000
+START=47000
+END=55000
+title=Listening to the locks
+[CHAPTER]
+TIMEBASE=1/1000
+START=55000
+END=61500
+title=A miniature waterway
+[CHAPTER]
+TIMEBASE=1/1000
+START=61500
+END=73500
+title=The Grand Canyon ride
+[CHAPTER]
+TIMEBASE=1/1000
+START=73500
+END=87500
+title=Palace of Horticulture
+[CHAPTER]
+TIMEBASE=1/1000
+START=87500
+END=105500
+title=Palace of Fine Arts
+[CHAPTER]
+TIMEBASE=1/1000
+START=105500
+END=114500
+title=Above the fairgrounds
+[CHAPTER]
+TIMEBASE=1/1000
+START=114500
+END=130000
+title=The fair after dark

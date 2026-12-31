@@ -1,0 +1,4 @@
+{
+  "assemble": "bash scripts/archive/render.sh",
+  "render": "out/archive.mp4"
+}

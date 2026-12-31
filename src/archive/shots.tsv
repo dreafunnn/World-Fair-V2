@@ -1,0 +1,27 @@
+# id                end     origin    start    length    crop_fraction   exposure
+01-portals          5.5     bancroft  1282.35  4.65      0.944           1.00
+02-gardens          10.5    bancroft  2197.64  4.30      0.939           1.00
+03-spray            14.5    gould     340.15   4.10      0.953           1.00
+04-ascent           23      gould     204.02   15.57     0.928           1.01
+05-jewels           27.5    gould     286.55   4.45      0.951           1.00
+06-universe         31.5    loc       28,44,1480,914
+07-ages             35.5    ages      596,44,2092,1604
+27-globe            40.5    bancroft  1671.38  4.23      0.873           1.00
+09-canal            44      canal     210,108,1932,1430
+10-platform         47      long      8.16     2.98      0.964           0.94
+11-listeners        50      long      5.30     2.68      0.939           1.12
+12-ships            55      long      0.09     4.98      0.941           1.00
+13-isthmus          61.5    bancroft  2607.42  7.47      0.94            1.00
+14-santafe          65.5    facade    254,95,1940,1463
+15-painting         69.5    worker    4,2,730,532
+16-canyon           73.5    scenery   11,5,386,281
+25-glass            77.5    gould     233.87   4.01      0.955           1.00
+17-horticulture     82.5    bancroft  1579.19  4.85      0.895           1.00
+18-cuba             87.5    cuba      78,235,1640,2166
+19-lagoon           91.5    bancroft  819.42   4.20      0.95            1.00
+20-colonnade        97.5    bancroft  825.02   5.90      0.923           1.00
+21-rotunda          105.5   bancroft  831.66   8.72      0.954           1.00
+22-bay              114.5   bancroft  1113.12  15.17     0.928           1.00
+23-zone             119     gould     614.64   5.12      0.923           1.00
+24-night            126     gould     583.15   10.82     0.965           1.00
+26-lights           130     gould     598.12   5.60      0.968           1.00

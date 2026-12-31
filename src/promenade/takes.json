@@ -1,0 +1,99 @@
+{
+  "01": {
+    "source": "assets/scratch/promenade/cast.png",
+    "seed": 31519,
+    "size": [
+      896,
+      512
+    ],
+    "frames": 105,
+    "steps": [
+      8,
+      3
+    ],
+    "prompt": "The camera is already travelling briskly forward and to the right. In one fluid tracking shot we pass two women walking directly in front of us on a broad, sunny garden path. At first, close behind their shoulders, we see the women gently turn their heads toward one another as they walk, arms swinging, their straw hats bobbing with their steps. The camera overtakes them on their right. The women pass close to the lens and exit the left edge of the frame, revealing a bustling plaza ahead. We glide between rows of palms toward the fountain. Colorful flower beds sweep past us. Dozens of visitors in 1915 clothes stroll across the plaza and water jets sparkle in the sun. The tall stone tower is steady in the distance. Eye level moving camera, wide lens, smooth fast dolly, strong foreground parallax, natural color, realistic live action."
+  },
+  "02": {
+    "source": "assets/generated/views/02.png",
+    "seed": 5719,
+    "size": [
+      832,
+      448
+    ],
+    "frames": 89,
+    "steps": [
+      8,
+      3
+    ],
+    "prompt": "Tracking shot forward toward the big arched doorway. A smooth FPV drone flies straight ahead very low over the surface of a turquoise pool and heads straight for the entrance on the left. The fixed bronze equestrian statue on its globe passes very close by on the right of the camera, sliding off to the right, as the great archway comes closer and closer. Dozens of tiny fairgoers walk on the path at the other end of the pool. Sunlight glistens on the rippling water. Jets of water arc across the right edge in the foreground, splashing into the water. Intense forward travel with clear depth, wide angle lens, natural sharp live action shot of the 1915 San Francisco fair."
+  },
+  "03": {
+    "source": "assets/generated/views/03.png",
+    "seed": 9813,
+    "size": [
+      896,
+      512
+    ],
+    "frames": 81,
+    "steps": [
+      8,
+      3
+    ],
+    "prompt": "Fast FPV drone fly-through, a spectacular continuous travelling shot. The camera races FORWARD through the center of a grand vaulted stone passage. The passage is clear and empty in front of the lens. Moving fast over the polished pavement, we rush between the painted side walls, pass underneath the huge arch and burst out into the sunshine. Along the outer walls, small groups of visitors walk toward the light. The edges of the arch rapidly expand out of frame, revealing more and more of a grand sunlit landscaped garden square. The camera banks gently toward the right and flies over the heads of the strolling crowd toward a monumental triumphal arch. The whole scene rushes by in smooth sweeping motion. Immersive flight, period drama, photorealistic 1915 San Francisco.",
+    "trim": [
+      0,
+      31
+    ]
+  },
+  "04": {
+    "source": "assets/generated/views/04.png",
+    "seed": 21940,
+    "size": [
+      832,
+      448
+    ],
+    "frames": 97,
+    "steps": [
+      8,
+      3
+    ],
+    "prompt": "An exhilarating low aerial shot. The camera swoops diagonally forward to the RIGHT and cranes up over the balustrade, the marble flower pots quickly passing underneath and out of sight. We fly past the big cascading fountain on the left and rise high above the reflecting pool. The fountain moves rapidly to our left, revealing a crowd walking on the curved paths far below. Camera tilts slightly down as we climb, looking down on the water. Ripples travel across the sunlit pool and break up the reflections. Water pours from the fountain in a sparkling shower of moving droplets. The beautiful distant arch remains solid in the background. Wide angle stabilized camera in flight, strong parallax, bright authentic live action, 1915 world's fair."
+  },
+  "09": {
+    "source": "assets/generated/views/09.png",
+    "seed": 23831,
+    "size": [
+      896,
+      512
+    ],
+    "frames": 105,
+    "steps": [
+      8,
+      3
+    ],
+    "prompt": "Steady forward walking shot in a sunlit 1915 exhibition garden. We are right behind a couple in period dress walking away from us. We follow them along the path beside the pool. The couple remain in front of us with their backs to the camera as they walk together toward the tall tower. Her long dark skirt ripples. He wears a suit and striped straw hat. We pass the green bench. The shadow of the trees slides over the path. The camera gets closer to the backs of the two people as they keep walking, while the stately tower ahead remains high in the frame and the sun sparkles on tiny ripples in the pool on our right. A level tracking shot at human eye height, smooth natural walking pace, sunlit realistic modern cinematography with deep focus.",
+    "trim": [
+      23,
+      0
+    ]
+  },
+  "09wide": {
+    "source": "assets/generated/views/09.png",
+    "seed": 72991,
+    "size": [
+      896,
+      512
+    ],
+    "frames": 105,
+    "steps": [
+      8,
+      3
+    ],
+    "prompt": "A stabilized aerial camera glides fast FORWARD along the edge of a reflecting pool in a bright garden court. Starting at waist height over the path, the camera flies diagonally forward out over the blue pool toward the large stone globe monument on the opposite shore. The green benches, trees, and a strolling couple sweep rapidly past on the left and fall behind us. Seen from behind, two tiny pedestrians in period clothes walk slowly away from camera toward the distant column. The water shimmers in a gentle breeze and ripples break up reflections of the arcade. Moving sunlight on water. Small distant figures walk between the trees and pillars. A clear uninterrupted flight low over water in a spectacular real 1915 garden, the elaborate architecture remains rigid and sharply defined.",
+    "trim": [
+      0,
+      86
+    ],
+    "duration_frames": 114
+  }
+}
